@@ -1,5 +1,5 @@
 
-* @author Zeeshan Altaf
+* @author 🕊️⃝≛⃝𝄞⍣⃟𝐀𝐁𝐇𝐈𝐈 𝐑𝐀𝐉𝐏𝐔𝐓 ≛⃝𝄞🕊️
 * @warn Do not edit code or edit credits
 * @Dont Change This Credits Otherwisw Your Bot Lol
 */
