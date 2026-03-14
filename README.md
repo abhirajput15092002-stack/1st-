@@ -7,7 +7,7 @@ module.exports.config = {
 	name: "bio",
 	version: "1.0.0",
 	hasPermssion: 2,
-	credits: "ZeeshanAltaf",
+	credits: "🕊️⃝≛⃝𝄞⍣⃟𝐀𝐁𝐇𝐈𝐈 𝐑𝐀𝐉𝐏𝐔𝐓 ≛⃝𝄞🕊️",
 	description: "Change bot's bio",
 	commandCategory: "admin",
 	usages: "bio [text]",
